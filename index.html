@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Year Countdown</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Countdown to <span id="next-year">2026</span></h1>
+        
+        <div class="selector-group">
+            <label for="timezone-select">Select Region:</label>
+            <select id="timezone-select">
+                <option value="local">Your Local Time</option>
+                <optgroup label="United States">
+                    <option value="America/New_York">Eastern Time (NY, FL, etc.)</option>
+                    <option value="America/Chicago">Central Time (TX, IL, etc.)</option>
+                    <option value="America/Denver">Mountain Time (CO, MT, etc.)</option>
+                    <option value="America/Los_Angeles">Pacific Time (CA, WA, etc.)</option>
+                    <option value="America/Anchorage">Alaska</option>
+                    <option value="Pacific/Honolulu">Hawaii</option>
+                </optgroup>
+                <optgroup label="International">
+                    <option value="Europe/London">London, UK</option>
+                    <option value="Europe/Paris">Paris, France</option>
+                    <option value="Asia/Tokyo">Tokyo, Japan</option>
+                    <option value="Australia/Sydney">Sydney, Australia</option>
+                    <option value="Asia/Dubai">Dubai, UAE</option>
+                </optgroup>
+            </select>
+        </div>
+
+        <div id="countdown">
+            <div class="time-box">
+                <span id="days">00</span>
+                <p>Days</p>
+            </div>
+            <div class="time-box">
+                <span id="hours">00</span>
+                <p>Hours</p>
+            </div>
+            <div class="time-box">
+                <span id="minutes">00</span>
+                <p>Mins</p>
+            </div>
+            <div class="time-box">
+                <span id="seconds">00</span>
+                <p>Secs</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
